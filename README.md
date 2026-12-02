@@ -2,11 +2,31 @@
 
 A web application for managing employees, attendance, leave and payroll, with separate access for Admin, HR, Manager and Employee users.
 
-<!--
-Add screenshots here (save images in docs/screenshots/):
+## Application Screenshots
 
-![Dashboard](docs/screenshots/dashboard.png)
--->
+### Login Page
+![Login Page](docs/screenshots/login.png)
+
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/Admin-dashboard.png)
+
+### HR Dashboard
+![Admin Dashboard](docs/screenshots/Hr-dashboard.png)
+
+### Manager Dashboard
+![Admin Dashboard](docs/screenshots/Manager-dashboard.png)
+
+### Employee Dashboard
+![Employee Dashboard](docs/screenshots/Employee-dashboard.png)
+
+<!-- ### Attendance Management
+![Attendance Management](docs/screenshots/attendance.png)
+
+### Leave Management
+![Leave Management](docs/screenshots/leave-management.png)
+
+### Payroll Management
+![Payroll Management](docs/screenshots/payroll.png) -->
 
 ## About
 
